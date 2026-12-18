@@ -154,6 +154,7 @@ Building your first agent? Do these in order:
 - [Zep](https://github.com/getzep/zep) — Long-term memory and context engineering for agents.
 - [Graphiti](https://github.com/getzep/graphiti) — Build real-time, temporally-aware knowledge graphs for agent memory.
 - [Cognee](https://github.com/topoteretes/cognee) — Memory for agents using knowledge graphs + vector stores.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Cloud memory layer shared across Claude Code, Codex, Cursor and other Agents, so context carries over to another Agent, computer or session.
 
 ## 5. Tools & Actions
 
