@@ -94,6 +94,7 @@ Building your first agent? Do these in order:
 - [SGLang](https://github.com/sgl-project/sglang) — Fast serving framework for LLMs and vision models; strong structured-output support.
 - [Text Generation Inference (TGI)](https://github.com/huggingface/text-generation-inference) — Hugging Face's production inference server for open models.
 - [LiteLLM](https://github.com/BerriAI/litellm) — One OpenAI-compatible API in front of 100+ model providers; essential for provider-agnostic agents.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — Self-hosted AI API gateway that exposes OpenAI- and Anthropic-compatible APIs, fails over across upstream key pools, and applies rate limits and prepaid usage billing.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) — Fast CPU/GPU inference for GGUF models; powers much of the local ecosystem.
 - [LM Studio](https://lmstudio.ai/) — Desktop app for running and serving local models with a GUI.
 
