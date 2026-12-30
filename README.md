@@ -186,6 +186,7 @@ Building your first agent? Do these in order:
 - [Helicone](https://github.com/Helicone/helicone) — Observability and logging proxy for LLM apps.
 - [Laminar](https://github.com/lmnr-ai/lmnr) — Open-source tracing + evals platform built for agent engineering (Apache-2.0).
 - [AgentOps](https://github.com/AgentOps-AI/agentops) — Session replay, metrics, and monitoring for agents (fully open-source dashboard).
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Groups observed n8n steps by mission and compares matching steps across runs.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) — OpenTelemetry-based observability for LLM apps.
 
 ## 8. Deployment & Runtime
